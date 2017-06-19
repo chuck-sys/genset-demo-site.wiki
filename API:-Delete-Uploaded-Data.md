@@ -26,6 +26,12 @@ Code | Reason
 
 #### Sample Call
 
-```html
-<a href="/api/upload/123456"
+```js
+$.ajax({
+    url: "/api/upload/123456",
+    type: "DELETE"
+})
+.done(function(resp) {
+    window.location.href = "/";
+}
 ```
