@@ -2,7 +2,7 @@ Gets the log file for a specific session.
 
 #### URL
 
-`/api/logs`
+`/api/uploads/<sid>/logs`
 
 #### Method
 
@@ -10,9 +10,7 @@ Gets the log file for a specific session.
 
 #### URL Parameters
 
-Name | Description | Type | Required?
----|---|---|---
-`sid` | Session ID of the log files you request | `string` | Yes
+None
 
 #### Data Parameters
 
@@ -29,7 +27,7 @@ Code | Reason
 #### Sample Call
 
 ```js
-$.get("/api/logs?sid=123456", function(resp) {
+$.get("/api/uploads/123456/logs", function(resp) {
     $("#logs").text(resp);
 });
 ```
