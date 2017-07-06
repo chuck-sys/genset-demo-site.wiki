@@ -27,5 +27,5 @@ Code | Reason
 #### Sample Call
 
 ```html
-<a href="/api/download/_90rsatars87" class="btn btn-primary">Download Results</a>
+<a href="/api/uploads/_90rsatars87/download" class="btn btn-primary">Download Results</a>
 ```
