@@ -2,7 +2,7 @@ Handles results download requests.
 
 #### URL
 
-`/api/download/<sid>`
+`/api/uploads/<sid>/download`
 
 #### Method
 
