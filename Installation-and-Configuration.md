@@ -83,3 +83,21 @@ you must source your environment file as such.
 ```sh
 . .env
 ```
+
+## Firebase
+
+Firebase is actually not as important as one would think. The only reason it is
+included in this project is because I wanted to have instantaneous updates on-screen,
+instead of having the user refresh the screen madly.
+
+To set up firebase, do the following:
+
+1. Set up an account (preferably free)
+2. Create a new project
+3. Go to Users & Permissions from the settings gear icon
+4. Create a new service account with all the priveleges
+5. Download the private key and upload the private key to the server
+6. Make a note of where the private key is located, and change the `.env` file accordingly
+
+As mentioned before, this site should work without firebase - just remember to change the
+`FIREBASE` variable from `True` to `False`.
