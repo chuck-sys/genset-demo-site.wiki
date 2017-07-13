@@ -27,7 +27,7 @@ Code | Reason
 #### Sample Call
 
 ```js
-$.get("/api/uploads/123456/logs", function(resp) {
+$.get("/api/uploads/_432nevsr3/logs", function(resp) {
     $("#logs").text(resp);
 });
 ```
