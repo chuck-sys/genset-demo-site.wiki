@@ -1,4 +1,4 @@
-Deletes uploaded data, safely.
+Deletes uploaded data, safely. Also removes the corresponding firebase entry, if any.
 
 #### URL
 
