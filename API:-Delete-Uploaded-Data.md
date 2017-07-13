@@ -28,7 +28,7 @@ Code | Reason
 
 ```js
 $.ajax({
-    url: "/api/upload/123456",
+    url: "/api/upload/_432nevsr3",
     type: "DELETE"
 })
 .done(function(resp) {
