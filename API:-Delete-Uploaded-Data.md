@@ -35,3 +35,8 @@ $.ajax({
     window.location.href = "/";
 }
 ```
+
+#### Note
+
+Will not delete the data in testing mode; only deletes user upload data when
+`TESTING == False`.
