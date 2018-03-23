@@ -33,7 +33,7 @@ $.ajax({
 })
 .done(function(resp) {
     window.location.href = "/";
-}
+});
 ```
 
 #### Note
