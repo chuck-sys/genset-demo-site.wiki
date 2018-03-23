@@ -2,7 +2,7 @@ Deletes uploaded data, safely. Also removes the corresponding firebase entry, if
 
 #### URL
 
-`/api/upload/<sid>`
+`/api/uploads/<sid>`
 
 #### Method
 
@@ -28,7 +28,7 @@ Code | Reason
 
 ```js
 $.ajax({
-    url: "/api/upload/_432nevsr3",
+    url: "/api/uploads/_432nevsr3",
     type: "DELETE"
 })
 .done(function(resp) {
